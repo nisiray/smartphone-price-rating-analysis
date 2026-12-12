@@ -54,8 +54,8 @@ Power Query &emsp;&emsp;&emsp; DAX &emsp;&emsp;&emsp; Data Modelling and Visuali
 |---|---|
 | Power BI Dashboard | [Download PBIX](dashboard/smartphone-dashboard.pbix) |
 | Dataset | [View Dataset](data/smartphone-dataset.xlsx) |
-| Data preprocessing Steps | [View PDF](reports/project-report.pdf) |
-| Presentation | [Download PDF](reports/presentation.pdf) |
+| Data preprocessing Steps | [View PDF](reports/Group07-Datapreparation.pdf) |
+| Presentation | [Download PDF](reports/Group07-Presentationdeck.pdf) |
 
 
 ## Contributors
